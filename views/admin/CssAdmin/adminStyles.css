@@ -1,0 +1,216 @@
+/* ===========================
+   RESET & GLOBAL
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    display: flex;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+nav {
+    width: 260px;
+    height: 100vh;
+    background: #1f2937;           /* Màu tối sang trọng */
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+    overflow-y: auto;
+    box-shadow: 3px 0 10px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+nav .menu-scroll {
+    flex: 1;                /* chiếm toàn bộ phần trống */
+    overflow-y: auto;       /* chỉ phần này cuộn */
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    margin-bottom: 4px;
+}
+
+nav ul li > a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.25s;
+    border-left: 4px solid transparent;
+}
+
+nav ul li > a:hover {
+    background: #374151;
+    border-left: 4px solid #3b82f6;     /* Blue highlight */
+}
+
+/* ===========================
+   DROPDOWN MENU
+=========================== */
+nav ul li ul {
+    display: none;
+    background: #2d3644;
+}
+
+nav ul li ul li a {
+    padding: 10px 45px;
+    color: #d1d5db;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+nav ul li ul li a:hover {
+    background: #445064;
+}
+
+/* ===========================
+   LOGOUT BUTTON
+=========================== */
+nav .logout {
+    
+    bottom: 20px;          /* Dính đáy sidebar */
+    left: 20px;            /* Cách cạnh trái sidebar 20px */
+    right: 20px;           /* Kéo dài nút vừa đủ sidebar */
+    padding: 12px 0;
+    margin: 20px;
+    background: #dc2626;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+nav .logout:hover {
+    background: #ef4444;
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+main {
+    margin-left: 260px;
+    padding: 25px;
+    width: calc(100% - 260px);
+}
+
+main h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+main p {
+    font-size: 16px;
+    color: #374151;
+}
+
+
+
+
+/* ======= Nút Thêm người dùng bên trái ======= */
+.add-user-container {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.add-user-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #198754; /* nút tối */
+    color: #f9fafb;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.add-user-btn:hover {
+    background-color: #374151;
+    transform: translateY(-2px);
+}
+
+/* ======= Bảng danh sách ======= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #ffffff; /* nền sáng */
+    color: #111827; /* chữ tối */
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 12px 8px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #111827; /* nền header nhạt */
+    color: #ffffff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9fafb; /* xen kẽ dòng nhạt */
+}
+
+table tr:hover {
+    background-color: #e5e7eb; /* hover nhẹ */
+}
+
+/* ======= Nút Sửa và Xóa trong bảng ======= */
+.table-action-btn {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 5px 10px;
+    color: #f9fafb;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.table-action-btn.edit {
+    background-color: #ffc107; 
+}
+
+.view-tour {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 5px 10px;
+    color: #f9fafb;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+    background-color: #2563eb; /* xanh dương */
+}
+
+.table-action-btn.delete {
+    background-color: #dc2626; /* đỏ */
+}
+
+.table-action-btn:hover {
+    opacity: 0.8;
+}
+
